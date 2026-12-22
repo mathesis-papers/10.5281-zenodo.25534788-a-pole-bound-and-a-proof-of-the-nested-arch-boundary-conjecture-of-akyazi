@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:akyazi-zavadski-2026-romik-conjecture-1-3:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "0193c4e73267dda5d296aed6e5d7f165340058e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0193c4e73267dda5d296aed6e5d7f165340058e7/D5/S3/StatisticalMechanics/Percolation/RomikConjectureOneThree.lean"
+      },
+      "lineage": "collected:akyazi-zavadski-2026-romik-conjecture-1-3:s1",
+      "macros": {
+        "\\Pf": "\\operatorname{Pf}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akyazi-zavadski-2026-romik-conjecture-1-3",
+      "scope": "in_scope",
+      "statement": "Let $R_m$ be the rational continuation from integers $N>m$ of the\nprobability of $m$ nested arches $F_m$ on the cylinder $C_N$ of\ncircumference $2N$. If $A_k$ counts alternating-sign matrices of order $k$,\nthen for each integer $k\\ge2$,\n\\[\n R_k(k)=R_{k-1}(k)=\\mathbb P_{C_k}(F_k)=1/A_k .\n\\]\nAlso $R_1(1)=1$. Hence the probability formula holds for all $N\\ge m\\ge1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A pole bound and a proof of the nested-arch boundary conjecture of Akyazi-Zavadski, Berestycki and Chhita",
+      "toolchain": null,
+      "version": 1,
+      "work": "akyazi-zavadski-2026-romik-conjecture-1-3"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:akyazi-zavadski-2026-romik-conjecture-1-3:1:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "0193c4e73267dda5d296aed6e5d7f165340058e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0193c4e73267dda5d296aed6e5d7f165340058e7/D5/S3/StatisticalMechanics/Percolation/RomikConjectureOneThree.lean"
+      },
+      "lineage": "collected:akyazi-zavadski-2026-romik-conjecture-1-3:s2",
+      "macros": {
+        "\\Pf": "\\operatorname{Pf}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akyazi-zavadski-2026-romik-conjecture-1-3",
+      "scope": "in_scope",
+      "statement": "For an integer $m\\ge1$, let $F_m$ pair $i$ with $2m+1-i$ for\n$1\\le i\\le m$ in the completely packed $O(1)$ model. Let $R_m$ continue\nits cylinder probability from circumferences $2N$ with $N>m$,\nand write $\\mathbb P_H(F_m)$ for its half-plane probability.\nPut $d_m=m(m+1)/2$ and\n\\[\n L_m(X)=\\prod_{j=0}^{m-1}\\bigl(4X^2-(2j+1)^2\\bigr)^{m-j}.\n\\]\nThen $L_m(X)R_m(X)=S_m(X^2)$ for a polynomial $S_m\\in\\mathbb Q[t]$\nof degree $d_m$ with leading coefficient $4^{d_m}\\mathbb P_H(F_m)>0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A pole bound and a proof of the nested-arch boundary conjecture of Akyazi-Zavadski, Berestycki and Chhita",
+      "toolchain": null,
+      "version": 1,
+      "work": "akyazi-zavadski-2026-romik-conjecture-1-3"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:akyazi-zavadski-2026-romik-conjecture-1-3:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0193c4e73267dda5d296aed6e5d7f165340058e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0193c4e73267dda5d296aed6e5d7f165340058e7/D5/S3/StatisticalMechanics/Percolation/RomikConjectureOneThree.lean"
+      },
+      "lineage": "collected:akyazi-zavadski-2026-romik-conjecture-1-3:s3",
+      "macros": {
+        "\\Pf": "\\operatorname{Pf}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "akyazi-zavadski-2026-romik-conjecture-1-3",
+      "scope": "in_scope",
+      "statement": "Fix an integer $m\\ge1$. Write $p_N$ for the probability of $m$ nested\narches on the cylinder of circumference $2N$ in the completely packed\n$O(1)$ model. Set $d=m(m+1)/2$ and\n$L_m(X)=\\prod_{j=1}^m(4X^2-(2j-1)^2)^{m+1-j}$.\nLet $S_m$ have degree at most $d$ and interpolate\n$S_m(N^2)=L_m(N)p_N$ for $N=m,\\ldots,m+d$.\nThen $p_N=S_m(N^2)/L_m(N)$ for every integer $N\\ge m$.\nThis formula admits an even numerator of degree $2d$ with dyadic\ncoefficients exactly when $S_m\\in\\mathbb Z[1/2][t]$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A pole bound and a proof of the nested-arch boundary conjecture of Akyazi-Zavadski, Berestycki and Chhita",
+      "toolchain": null,
+      "version": 1,
+      "work": "akyazi-zavadski-2026-romik-conjecture-1-3"
+    }
+  ]
+}

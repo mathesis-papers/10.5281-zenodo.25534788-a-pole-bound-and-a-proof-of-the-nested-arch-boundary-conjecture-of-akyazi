@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A pole bound and a proof of the nested-arch boundary conjecture of Akyazi-Zavadski, Berestycki and Chhita},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Cylinder probabilities in loop percolation; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\Pf}{Pf}
+
+\title{A pole bound and a proof of the nested-arch\\
+boundary conjecture of Akyazi-Zavadski,\\
+Berestycki and Chhita}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove Conjecture~1.3 of Akyazi-Zavadski, Berestycki and Chhita
+(\S1.2, p.~4, (1.2) of arXiv:2611.26570v1) by showing that the last white
+vertex in their continued Pfaffian has a unique partner of weight one.
+Thus the rational function for $k$ nested arches satisfies
+$R_k(k)=R_{k-1}(k)$ for every $k\ge2$, extending the cylinder probability
+formula to circumference $2k$. A kernel shift proves the odd-square
+denominator form suggested by Romik's examples for all nested patterns.
+Already for two arches, a pole at $3/2$ contradicts the denominator
+printed in the general conjecture. With the odd squares, only dyadicity
+of the numerator coefficients remains to be tested at each order.
+\end{abstract}
+
+\section{The missing endpoint}
+In the completely packed $O(1)$ loop model on a semi-infinite cylinder $C_N$
+of circumference $2N$, let $F_m$ be the event that boundary site $i$ is
+paired with $2m+1-i$ for $1\le i\le m$, where $1\le m\le N$.
+Akyazi-Zavadski, Berestycki and Chhita \cite[Theorem~1.2, (1.1)]{abc}
+give a rational function $R_m\in\mathbb Q(X)$ with
+$\mathbb P_{C_N}(F_m)=R_m(N)$ for integers $N>m$.
+Their dimer correspondence allows at most $N-1$ prescribed edges.
+Conjecture~1.3 \cite[\S1.2, p.~4, (1.2)]{abc} reads
+\textquotedblleft For every $k\ge2$, the rational function $R_k$ from Theorem~1.2
+satisfies $R_k(k)=R_{k-1}(k)$.\textquotedblright\
+At this endpoint the extra pair in the continued Pfaffian contributes exactly one.
+
+\begin{theorem}\label{thm:main}
+Let $R_m$ be the rational continuation from integers $N>m$ of the
+probability of $m$ nested arches $F_m$ on the cylinder $C_N$ of
+circumference $2N$. If $A_k$ counts alternating-sign matrices of order $k$,
+then for each integer $k\ge2$,
+\[
+ R_k(k)=R_{k-1}(k)=\mathbb P_{C_k}(F_k)=1/A_k .
+\]
+Also $R_1(1)=1$. Hence the probability formula holds for all $N\ge m\ge1$.
+\end{theorem}
+
+The value $1/A_k$ follows from the Di Francesco--Zinn-Justin sum rule
+\cite[Theorem~5 and homogeneous limit]{df}, as in
+\cite[Theorem~1.9]{rom}. Equation (2.8) of \cite{abc} also derives it
+from the correspondence of Fonseca and Zinn-Justin \cite{fz}.
+Indeed, $F_{k-1}$ on $C_k$ forces the remaining sites $2k-1,2k$ to pair.
+Shifting all labels forward by one modulo $2k$ gives $F_k$, so rotation
+invariance equates their probabilities. The question is why evaluation of
+$R_k$ gives this same number. The authors verified the identity for
+$2\le k\le8$ \cite[p.~4]{abc}. They also report Romik's solution of the
+broader rationality conjectures \cite[Remark~1.5]{abc}.
+
+The denominators in Romik's examples \cite[p.~20, (7)--(10)]{rom}
+involve successive odd squares. We prove this form for nested arches.
+
+\begin{theorem}\label{poles}
+For an integer $m\ge1$, let $F_m$ pair $i$ with $2m+1-i$ for
+$1\le i\le m$ in the completely packed $O(1)$ model. Let $R_m$ continue
+its cylinder probability from circumferences $2N$ with $N>m$,
+and write $\mathbb P_H(F_m)$ for its half-plane probability.
+Put $d_m=m(m+1)/2$ and
+\[
+ L_m(X)=\prod_{j=0}^{m-1}\bigl(4X^2-(2j+1)^2\bigr)^{m-j}.
+\]
+Then $L_m(X)R_m(X)=S_m(X^2)$ for a polynomial $S_m\in\mathbb Q[t]$
+of degree $d_m$ with leading coefficient $4^{d_m}\mathbb P_H(F_m)>0$.
+\end{theorem}
+
+\section{A forced pair in the Pfaffian}
+Write $M_m(X)$ for the skew matrix in \cite[(5.25)]{abc} with the entries
+of \cite[Lemma~4.3]{abc} continued by (4.12) and Proposition~5.1 there.
+The order is $w_0,b_0,\ldots,w_{m-1},b_{m-1}$, white then black on each
+edge. The block formulas are independent of $m$, so deleting the
+last pair gives $M_{m-1}(X)$, with $M_0$ empty. For integers $N>m$, both $\Pf M_m(N)$ and
+$R_m(N)$ equal the same probability by \cite[Corollary~4.2]{abc}.
+Clearing denominators gives a polynomial identity since there are infinitely
+many such $N$. Thus $R_m(X)=\Pf M_m(X)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Fix $k\ge1$. Denote the rational continuations of $(-1)^Np(N-1,N-c,0)$
+and $H_N(c,d)$ by $P_X(c)$ and $H_X(c,d)$. For $1\le c,d\le2k$ put
+\[
+ D_c(X)=\prod_{a=1}^{c-1}\frac{X^2-a^2}{4X^2-a^2}.
+\]
+By \cite[(4.12), (5.1)]{abc},
+$P_X(c)=(-1)^c(3c-1)\binom{2c-2}{c-1}D_c(X)/(2c)$,
+and for $c>d$ the expression for $H_X(c,d)$ has the factor $D_c(X)$.
+The remaining variable denominators in its bracket are products of
+$4X^2-j^2$ with $1\le j<d$. Skew symmetry handles $d>c$, and the
+diagonal is zero. All denominator indices are strictly below $2k$,
+so these expressions are regular at $X=k$, as observed in
+\cite[\S5.4]{abc}. The factor with $a=k$ now gives
+\[
+ P_k(c)=0\quad(c>k),\qquad H_k(c,d)=0\quad(\max(c,d)>k).
+\]
+
+For $0\le r,s<k$, set $W_r(c)=\binom{c-1}{2r+2-c}$ and
+$B_s(d)=\sum_{h\ge0}\binom d{2s+2-d-h}$, taking out-of-range binomial
+coefficients to be zero. With $M=M_k(k)$, the white rows of
+\cite[(4.8), (4.10)]{abc} read
+\begin{align*}
+ M_{w_r,w_s}&=\sum_{c=r+2}^{2r+2} W_r(c)
+              \sum_{d=s+2}^{2s+2} H_k(c,d)W_s(d),\\
+ M_{w_r,b_s}&=\delta_{rs}+\sum_{c=r+2}^{2r+2} W_r(c)
+         \left(P_k(c)+\sum_{d=1}^{2s+2}H_k(c,d)B_s(d)\right),
+\end{align*}
+where $\delta_{rs}$ is the Kronecker delta. For $r=k-1$ every $c$ is at
+least $k+1$. Only $\delta_{rs}$ survives. In the matching expansion of
+the Pfaffian every nonzero term therefore pairs the final two indices.
+This adjacent pair crosses no other pair and has weight $+1$, so
+$\Pf M=\Pf M_{k-1}(k)$. For $k=1$ the empty Pfaffian is one,
+and the two sites on $C_1$ must pair.
+For $k\ge2$ the smaller Pfaffian is $R_{k-1}(k)$, and (2.8) of
+\cite{abc} gives the claimed value.
+\end{proof}
+
+\section{Counting poles by shifting the kernel}
+\begin{proof}[Proof of Theorem~\ref{poles}]
+Keep $m$ fixed. Write $P(X)$ for the column of $P_X(c)$ and $H(X)$ for
+the matrix of $H_X(c,d)$, with indices from $1$ to $2m$. For columns
+$u,v$ put $u\wedge v=uv^{\mathsf T}-vu^{\mathsf T}$. We claim that
+\[
+ H(X+1)-H(X)=P(X+1)\wedge P(X).
+\]
+Indeed, let $p_w(c)$ equal the signed factorial expression in (4.12)
+for $1\le c\le w$ and zero for $c>w$. In \cite[(5.4), p.~31]{abc}
+set $w=N-\ell$. The first product has factors $(-1)^N p_w(c)$ and
+$(-1)^N p_{w-1}(d)$ by the substitution below (5.4). The second
+interchanges $c,d$. The sum starts at $w=\max(c,d)$, so increasing
+$N$ by one adds just the term $w=N+1$.
+For $N>2m$ the added term uses the rational expressions, proving the
+claim on an infinite set and hence identically.
+
+Let $T$ have rows $W_r,B_r$ in the endpoint order, extended by zero
+outside the summation ranges above, and let $e$ be one on black indices
+and zero on white indices. Equations (4.8)--(4.11) of \cite{abc} give
+\[
+ M_m(X)=C+T H(X)T^{\mathsf T}+(TP(X))\wedge e ,
+\]
+where $C$ has white-black block $I$, zero white-white block and
+black-black entries $-\operatorname{sgn}(s-r)$. In particular, the
+entries are even and bounded at infinity by (4.12) and (5.1).
+Each $P_X(c)$ has at most simple poles at the odd half-integers
+$\pm(2j+1)/2$, $0\le j<m$. Indeed, the numerator factor indexed by
+$a$ cancels the denominator indexed by $2a$ whenever the latter occurs.
+
+For a positive real $x$ choose an integer $q>0$ with $x+q>m$.
+Setting $u_i=TP(X+i)$ and telescoping yields
+\[
+ M_m(X)=C+TH(X+q)T^{\mathsf T}+u_0\wedge e
+                -\sum_{i=0}^{q-1}u_{i+1}\wedge u_i .
+\]
+The first two terms are regular at $x$. At $x=(2j+1)/2$ at most
+$u_0,\ldots,u_{m-j-1}$ can have a pole, each at most simple.
+At other positive $x$ all columns are regular. In the exterior algebra
+identify a skew matrix $A$ with $\sum_{a<b} A_{ab}e_a\wedge e_b$ in
+the standard basis. The coefficient of the volume element in its
+$m$th power divided by $m!$ is $\Pf A$, by the matching expansion.
+Any product using the same $u_i$ twice vanishes by alternation.
+Thus the pole order is at most $m-j$. Evenness treats negative points,
+and the original denominators exclude zero and nonreal poles.
+Multiplication by $L_m$ therefore gives an even polynomial of degree
+at most $2d_m$, since $R_m$ is bounded at infinity.
+
+By Romik's convergence lemma \cite[Lemma~1.17]{rom}, applied to the
+$m$ prescribed pairs as in \cite[(5.26)]{abc},
+\[
+ [t^{d_m}]S_m(t)=\lim_{N\to\infty}\frac{L_m(N)R_m(N)}{N^{2d_m}}
+ =4^{d_m}\mathbb P_H(F_m).
+\]
+To see positivity, use the independent fair plaquettes of \cite[Fig.~2, p.~7]{abc}.
+In the bottom row, join the bottom side to the right side in columns
+$1,\ldots,m$ and to the left in columns $m+1,\ldots,2m$.
+The middle two sites connect. Each other site exits at the top of the
+neighbouring plaquette one column nearer the centre, since the unused
+sides of that plaquette are paired. Repeat on the middle $2m-2$ columns
+of the next row, and continue down to width two. These $m(m+1)$ choices
+force $F_m$, so $\mathbb P_H(F_m)\ge 2^{-m(m+1)}$.
+\end{proof}
+
+\section{Interpolation and the two-arch formula}
+In Romik's Algorithm~B \cite[p.~51]{rom} keep the interpolation nodes
+and use the odd squares in the scaling factor.
+
+\begin{corollary}\label{test}
+Fix an integer $m\ge1$. Write $p_N$ for the probability of $m$ nested
+arches on the cylinder of circumference $2N$ in the completely packed
+$O(1)$ model. Set $d=m(m+1)/2$ and
+$L_m(X)=\prod_{j=1}^m(4X^2-(2j-1)^2)^{m+1-j}$.
+Let $S_m$ have degree at most $d$ and interpolate
+$S_m(N^2)=L_m(N)p_N$ for $N=m,\ldots,m+d$.
+Then $p_N=S_m(N^2)/L_m(N)$ for every integer $N\ge m$.
+This formula admits an even numerator of degree $2d$ with dyadic
+coefficients exactly when $S_m\in\mathbb Z[1/2][t]$.
+\end{corollary}
+\begin{proof}
+Theorems~1 and~2 identify the polynomial at $d+1$ distinct nodes,
+and $L_m(N)\ne0$ throughout the range. Any numerator with this denominator
+agrees with $S_m(X^2)$ at infinitely many integers, hence identically.
+Its nonzero coefficients are exactly those of $S_m$.
+\end{proof}
+
+For $m=2$, the two-edge Pfaffian gives
+\[
+ \bigl(S_2(4),S_2(9),S_2(16),S_2(25)\bigr)
+   = (1575/2,4725,20790,70686).
+\]
+To reproduce them, take $m=2$ in the matrix decomposition of \S3.
+Use $P_N(c)$ from \S2 and sum $p_w\wedge p_{w-1}$ for $1\le w\le N$
+to obtain $H(N)$, with $p_0=0$. For $N=2,3,4,5$, multiply
+$\Pf M=M_{12}M_{34}-M_{13}M_{24}+M_{14}M_{23}$ in one-based indices
+by $L_2(N)$. The cubic through the four values gives
+\[
+ R_2(X)=\frac{59X^6+299X^4+866X^2+576}
+ {16(4X^2-1)^2(4X^2-9)}.
+\]
+This proves the empirical formula in \cite[p.~20, (9)]{rom},
+given earlier after normalization by Zuber
+\cite[Conjecture~8(ii), pp.~10--11]{zub}, who credits Wilson.
+Its numerator is positive at $X=3/2$. Thus the factor $4X^2-9$ is essential.
+The denominator printed in \cite[Conjecture~1.12, (14)]{rom} and
+\cite[Conjecture~2.4, (2.1)]{abc} is
+$\prod_{j=1}^m(4X^2-j^2)^{m+1-j}$.
+At $m=2$ it is nonzero at $3/2$, contradicting (9) even if one requires
+agreement only for $N>2$, since that already determines the rational function.
+
+For the odd-square formula, dyadicity of all coefficients remains to be
+established uniformly in $m$.
+In the half-plane, Correia \cite[Theorem~1 and Corollary~2]{cor}
+proves \cite[Conjecture~6.1]{abc} and nested-arch dyadicity.
+The exact denominator in \cite[Conjecture~1.4]{abc} is a separate question.
+
+\paragraph{Scope.}
+The Lean proofs of
+\href{https://github.com/the-omega-institute/trureturing/blob/0193c4e73267dda5d296aed6e5d7f165340058e7/D5/S3/StatisticalMechanics/Percolation/RomikCylinderPfaffian.lean}{regular evaluation for $N\ge m$ and deletion of the last pair at $N=m$}
+concern the explicit Pfaffian.
+Assuming the integer Pfaffian identities for $N>m\ge1$,
+the \href{https://github.com/the-omega-institute/trureturing/blob/0193c4e73267dda5d296aed6e5d7f165340058e7/D5/S3/StatisticalMechanics/Percolation/RomikConjectureOneThree.lean}{Lean proof of the boundary identity}
+identifies both rational functions and their common value for $k\ge2$.
+The probability and enumeration inputs come from \cite{abc}.
+Theorem~2 and Corollary~3 are written proofs.
+Exact finite sums check Theorem~1 through $k=12$. For $1\le m\le5$,
+interpolation gives dyadic coefficients and $S_m((2j-1)^2/4)\ne0$
+for every $1\le j\le m$, so all pole bounds are attained in this range.
+
+\small
+\begin{thebibliography}{9}
+\raggedright
+\setlength{\itemsep}{2pt}
+\bibitem{abc} M. Akyazi-Zavadski, N. Berestycki and S. Chhita,
+\emph{On Romik's rationality conjectures for critical percolation} (2026),
+\href{https://arxiv.org/abs/2611.26570v1}{arXiv:2611.26570v1}.
+\bibitem{rom} D. Romik, \emph{Connectivity patterns in loop percolation I:
+the rationality phenomenon and constant term identities},
+\href{https://arxiv.org/abs/1303.6341v2}{arXiv:1303.6341v2} (2013).
+\bibitem{cor} T. Correia, \emph{Dyadic integrality of the half-plane percolation
+kernel}, version 3.0 (9 December 2026). Zenodo title
+\emph{Dyadic integrality of every entry of the half-plane percolation kernel},
+\href{https://doi.org/10.5281/zenodo.25006170}{doi:10.5281/zenodo.25006170}.
+\bibitem{df} P. Di Francesco and P. Zinn-Justin,
+\emph{Around the Razumov--Stroganov conjecture: proof of a multi-parameter sum rule},
+\href{https://arxiv.org/abs/math-ph/0410061v4}{arXiv:math-ph/0410061v4} (2006).
+\bibitem{fz} T. Fonseca and P. Zinn-Justin,
+\emph{On some ground state components of the $O(1)$ loop model},
+\href{https://arxiv.org/abs/0901.1679v4}{arXiv:0901.1679v4} (2009).
+\bibitem{zub} J.-B. Zuber,
+\emph{On the Counting of Fully Packed Loop Configurations. Some new conjectures},
+\href{https://arxiv.org/abs/math-ph/0309057v1}{arXiv:math-ph/0309057v1} (2003).
+\end{thebibliography}
+\smallskip
+\noindent\copyright\ 2026 Haobo Ma and Wenlin Zhang. Creative Commons Attribution 4.0 (CC BY 4.0).
+\end{document}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A pole bound and a proof of the nested-arch boundary conjecture of Akyazi-Zavadski, Berestycki and Chhita"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-22"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/akyazi-zavadski-2026-romik-conjecture-1-3?version=1"
+doi: "10.5281/zenodo.25534789"
+license: "CC-BY-4.0"
